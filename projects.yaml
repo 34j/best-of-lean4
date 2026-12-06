@@ -149,6 +149,10 @@ projects:
     github_id: leanprover/vscode-lean4
     category: tool
     description: Visual Studio Code extension.
+  - name: Fine Print
+    github_id: Archerkattri/fine-print
+    category: tool
+    description: Python calibration gates whose budget-ledger contract is proved in Lean 4 (`contracts/`).
   - name: lean4web
     category: tool
     github_id: leanprover-community/lean4web
