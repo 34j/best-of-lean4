@@ -267,6 +267,11 @@ projects:
     category: package
     homepage: https://kpp.kenosian.com/k-lean.html
     description: 64 machine-verified contracts for computational biology. sorry-free. Covers Michaelis-Menten, Hill equation, SIR epidemic models, eGFR, mRNA half-life, and more.
+  - name: LeanBio
+    github_id: fractastical/leanbio
+    category: package
+    homepage: https://delphibio.org/laws/
+    description: Machine-checked candidate laws of biology in Lean 4 (Apache 2.0, Physlib conventions, Mathlib v4.35.0), organized by biological domain with elimination certificates.
   # community
   - name: Zulip chat for discussions about Lean and mathlib
     category: community
