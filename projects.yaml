@@ -164,6 +164,11 @@ projects:
   - name: LeanCopilot
     category: tool
     github_id: lean-dojo/LeanCopilot
+  - name: TheoremOS
+    github_id: HuggingMath/theorem-os-harness
+    category: tool
+    description: Human-in-the-loop research workbench and agent harness for Lean 4 with blind back-translation statement review and independent kernel verification.
+    homepage: https://theoremos.top/en/
   - name: Reservoir
     category: tool
     github_id: leanprover/reservoir
