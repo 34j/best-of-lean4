@@ -138,8 +138,8 @@ projects:
   - name: Lean Klein-Gordon Derivation
     category: package
     github_id: gpartin/LeanKleinGordonDerivation
-    homepage: https://zenodo.org/records/24287570
-    description: Sorry-free Lean 4 derivation of a Klein-Gordon continuum readout from a two-field C19 cubic-lattice action, with explicit spatial and timestep error bounds and a staged publication audit.
+    homepage: https://github.com/gpartin/LeanKleinGordonDerivation/releases/tag/v0.14.0-research
+    description: Fourteen-stage Lean proof of C19 lattice dispersion, a finite-mode Schrödinger limit, and finite-time convergence to smooth Klein–Gordon solutions under explicit hypotheses.
   # tool
   - name: vscode-lean4
     github_id: leanprover/vscode-lean4
