@@ -144,6 +144,11 @@ projects:
     github_id: FloatingPragma/observer-patch-holography
     homepage: https://github.com/FloatingPragma/observer-patch-holography/tree/main/Lean
     description: Lean 4 library of Observer Patch Holography, with machine-checked results for an approach to reconstructing physics from observers' records. [Paper](https://philpapers.org/rec/MUEFOC)
+  - name: hachimia
+    category: package
+    github_id: Buddy-Further/hachimia
+    homepage: https://github.com/Buddy-Further/hachimia/tree/main/formal
+    description: Pure-Init Lean 4.36.0 formal verification suite (8 models, 391 kernel-checked theorems, 0 sorry, 68 reproduced counterexamples) checking security boundaries, SSE replay, scheduling, and Android UI state machines for the hachimia mobile coding workspace.
   # tool
   - name: vscode-lean4
     github_id: leanprover/vscode-lean4
