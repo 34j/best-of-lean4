@@ -152,7 +152,7 @@ _Reusable Lean 4 code (theorems, etc.)_
 
 <details><summary><b><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/Lean">Observer Patch Holography</a></b> (🥇2) - Lean 4 library of Observer Patch Holography, with.. <code>❗Unlicensed</code></summary>
 
-- [GitHub]() (👨‍💻 23):
+- [GitHub]() (👨‍💻 24):
 
       ```
       git clone https://github.com/FloatingPragma/observer-patch-holography
@@ -222,7 +222,7 @@ _Lean 4 Games_
 
 <details><summary><b><a href="https://adam.math.hhu.de/">Lean Game Server</a></b> (🥇2) - Mainly for Natural Number Game. Be careful not to confuse this.. <code>❗Unlicensed</code></summary>
 
-- [GitHub]() (👨‍💻 45):
+- [GitHub]() (👨‍💻 46):
 
       ```
       git clone https://github.com/leanprover-community/lean4game
