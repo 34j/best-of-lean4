@@ -92,6 +92,12 @@ projects:
     category: package-meta
     github_id: kbr-/kotlean
     description: Write Android apps in Lean and prove them; thin Kotlin host
+  - name: leanfran
+    category: package-meta
+    github_id: conao3/lean-leanfran
+    pypi_id: leanfran
+    npm_id: leanfran
+    description: Embeds Lean 4 definitions and proofs in Rust, Python, TypeScript, Go, C, Clojure, and PHP, compiling proved functions to native code and checking host implementations against Lean specs.
   - name: SciLean
     category: package
     github_id: lecopivo/SciLean
