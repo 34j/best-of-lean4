@@ -130,6 +130,10 @@ projects:
     github_id: pragyaangaur/Polyhex-Hull
     homepage: https://arxiv.org/abs/2609.30310
     description: Mathlib proof of Kurz's conjecture that the convex hull of a polyhex with n unit-area hexagons has area at most ⌊n² + 14n/3 + 1⌋/6, via the sharper bound ⌈n² + 14n/3⌉/6 (OEIS A399934).
+  - name: quantavane-lean-records
+    category: package
+    github_id: arhancanli/quantavane-lean-records
+    description: Lean 4 kernel checks of combinatorial certificates - 44 covering designs (each with a planted wrong design that fails), binary covering codes, covering arrays, D(C_6^13) >= 67 and finite cases of Erdős problems 542 and 1159; no sorry, no native_decide, standard axioms only.
   - name: werr
     category: package
     github_id: pCwOrM/werr
