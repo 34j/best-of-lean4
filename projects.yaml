@@ -111,6 +111,11 @@ projects:
     category: package
     github_id: cyborg-garden/fde-lean
     description: First-degree entailment (Belnap-Dunn four-valued logic) with soundness, completeness, and decidability proved. Proofs written by an AI agent, checked by the Lean kernel.
+  - name: LeanLorentzInvariance
+    category: package
+    github_id: gpartin/LeanLorentzInvariance
+    homepage: https://github.com/gpartin/LeanLorentzInvariance
+    description: Lean 4 bounds on directional and boost errors for free light and matter waves on a cubic lattice.
   - name: LeanDiracDerivation
     category: package
     github_id: gpartin/LeanDiracDerivation
