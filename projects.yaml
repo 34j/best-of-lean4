@@ -144,6 +144,11 @@ projects:
     github_id: FloatingPragma/observer-patch-holography
     homepage: https://github.com/FloatingPragma/observer-patch-holography/tree/main/Lean
     description: Lean 4 library of Observer Patch Holography, with machine-checked results for an approach to reconstructing physics from observers' records. [Paper](https://philpapers.org/rec/MUEFOC)
+  - name: lean-israel-pension
+    category: package
+    github_id: assafch/lean-israel-pension
+    homepage: https://assafch.github.io/lean-israel-pension/
+    description: Lean 4 formalisation of Israeli pension and retirement-tax law, with free browser calculators built on it.
   # tool
   - name: vscode-lean4
     github_id: leanprover/vscode-lean4
