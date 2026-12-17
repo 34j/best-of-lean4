@@ -152,7 +152,7 @@ _Reusable Lean 4 code (theorems, etc.)_
 
 <details><summary><b><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/Lean">Observer Patch Holography</a></b> (🥇2) - Lean 4 library of Observer Patch Holography, with.. <code>❗Unlicensed</code></summary>
 
-- [GitHub]() (👨‍💻 24):
+- [GitHub]() (👨‍💻 29):
 
       ```
       git clone https://github.com/FloatingPragma/observer-patch-holography
