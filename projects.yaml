@@ -182,13 +182,6 @@ projects:
     github_id: nazeeh111/ProofRipple
     category: tool
     description: Derives consequences of supported Lean theorems, checks their proof terms and measures whether reusing them helps a bounded search.
-
-
-
-
-
-
-
   # game
   - name: Lean Game Server
     github_id: leanprover-community/lean4game
