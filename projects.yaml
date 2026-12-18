@@ -111,6 +111,11 @@ projects:
     category: package
     github_id: cyborg-garden/fde-lean
     description: First-degree entailment (Belnap-Dunn four-valued logic) with soundness, completeness, and decidability proved. Proofs written by an AI agent, checked by the Lean kernel.
+  - name: LeanEinsteinDerivation
+    category: package
+    github_id: gpartin/LeanEinsteinDerivation
+    homepage: https://github.com/gpartin/LeanEinsteinDerivation
+    description: Lean proofs of a C19 weak-field clock Green law, a source-free Maxwell wave, and a free Dirac sector.
   - name: LeanDiracDerivation
     category: package
     github_id: gpartin/LeanDiracDerivation
