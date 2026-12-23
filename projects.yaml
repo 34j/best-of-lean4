@@ -138,6 +138,11 @@ projects:
     category: package
     github_id: pragyaangaur/Real-Power-Cauchy-Schwarz
     homepage: https://pragyaangaur.github.io/Real-Power-Cauchy-Schwarz/
+  - name: projectdxai-math
+    category: package
+    github_id: ProjectDXAI/math
+    homepage: https://arxiv.org/abs/2612.29654
+    description: Zero-import Lean 4 formalizations across division-free resultants, modular subset-sum, entropic fibring, elliptic-curve character sums, border arithmetic circuit ideals, threshold-circuit lower bounds, and curve-fiber cohomology vanishing (46 modules, 5,378 theorems checked across 4 independent kernels).
     description: Mathlib proof of the real-power Cauchy-Schwarz conjecture of Johnston, Plosker, Torrance and Varona for every real p ≥ 2, with all equality cases and the exact condition for weighted versions.
   - name: Observer Patch Holography
     category: package
