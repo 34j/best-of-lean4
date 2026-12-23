@@ -267,6 +267,11 @@ projects:
     category: package
     homepage: https://kpp.kenosian.com/k-lean.html
     description: 64 machine-verified contracts for computational biology. sorry-free. Covers Michaelis-Menten, Hill equation, SIR epidemic models, eGFR, mRNA half-life, and more.
+  - name: toroidal-3d-queens-lean
+    github_id: EthYusuf/toroidal-3d-queens-lean
+    category: package
+    homepage: https://doi.org/10.5281/zenodo.25243997
+    description: 22 standalone Lean 4 (v4.37.0) kernel-reduction certificates (by decide, zero Mathlib, zero sorry, zero axioms) verifying independent-set lower-bound witnesses for 3D toroidal queen graphs (3 <= N <= 10) and a 27-clique partition theorem (m = 1..3), alongside Z3/branch-and-bound search scripts and manuscripts.
   # community
   - name: Zulip chat for discussions about Lean and mathlib
     category: community
