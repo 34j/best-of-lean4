@@ -101,6 +101,11 @@ projects:
   - name: SATurn
     category: package
     github_id: siddhartha-gadgil/Saturn
+  - name: lean-certificates
+    category: package
+    github_id: metavert-io/lean-certificates
+    homepage: https://github.com/metavert-io/lean-certificates
+    description: Solver certificates as kernel-checked Lean theorems. Unsatisfiability proofs (LRAT), witness tables, and exact sum-of-squares and PSD certificates become theorems on Mathlib, without `native_decide`.
   - name: lean-crypto
     category: package
     github_id: joehendrix/lean-crypto
