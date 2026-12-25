@@ -301,3 +301,8 @@ projects:
     homepage: https://www.nicovideo.jp/tag/Lean
     labels: [ja]
     description: Niconico movies. Entertaining instructions using TTS software have been uploaded.
+  - name: Lean 4 from Scratch
+    category: movie
+    github_id: stubbi/lean-4-from-scratch
+    homepage: https://www.youtube.com/playlist?list=PLDYDbr2AVILY
+    description: Beginner video course in 29 short episodes, presented by an AI avatar, with exercises for the Lean playground.
