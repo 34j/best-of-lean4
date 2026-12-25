@@ -139,6 +139,11 @@ projects:
     github_id: pragyaangaur/Real-Power-Cauchy-Schwarz
     homepage: https://pragyaangaur.github.io/Real-Power-Cauchy-Schwarz/
     description: Mathlib proof of the real-power Cauchy-Schwarz conjecture of Johnston, Plosker, Torrance and Varona for every real p ≥ 2, with all equality cases and the exact condition for weighted versions.
+  - name: merca-divisor-conjectures-lean
+    category: package
+    github_id: sohan-bhat/merca-divisor-conjectures-lean
+    homepage: https://doi.org/10.5281/zenodo.25513189
+    description: Mathlib proofs that settle Conjectures 2, 3, 4 and 5 of Merca's 2022 paper on the number of divisors modulo 4. Conjectures 3 and 5 are true, and Conjectures 2 and 4 are false.
   - name: Observer Patch Holography
     category: package
     github_id: FloatingPragma/observer-patch-holography
