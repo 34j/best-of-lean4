@@ -291,6 +291,10 @@ projects:
     category: awesome
     homepage: https://proofassistants.stackexchange.com/questions/2305/where-is-the-syntax-of-lean-4-documented
     description: Discussion regarding Lean 4 documentation.
+  - name: awesome-lean4-open-problems
+    category: awesome
+    github_id: AIandLabor/awesome-lean4-open-problems
+    description: Curated list of open mathematical problems formalized in Lean 4, with collections, benchmarks, and tooling.
   # movie
   - name: lean4 - YouTube
     category: movie
