@@ -144,6 +144,16 @@ projects:
     github_id: FloatingPragma/observer-patch-holography
     homepage: https://github.com/FloatingPragma/observer-patch-holography/tree/main/Lean
     description: Lean 4 library of Observer Patch Holography, with machine-checked results for an approach to reconstructing physics from observers' records. [Paper](https://philpapers.org/rec/MUEFOC)
+  - name: grassmannian-records
+    category: package
+    github_id: inSeas0n/grassmannian-records
+    homepage: https://doi.org/10.5281/zenodo.25024246
+    description: Zero-sorry Lean 4 (Init-only) rational chordal-distance and Gram-matrix certificates for 134 Grassmannian subspace packings (`Gr(1,m)` and `Gr(k,m)`), alongside CC0-1.0 coordinate tables.
+  - name: SphereLUT
+    category: package
+    github_id: inSeas0n/SphereLUT
+    homepage: https://doi.org/10.5281/zenodo.25315005
+    description: Zero-sorry Lean 4 algebraic proofs (26 theorems) verifying exact integer arithmetic, E8 Conway-Sloane decoding invariants, and dequantization-free lookup-table bounds for 4-bit lattice LLM inference.
   # tool
   - name: vscode-lean4
     github_id: leanprover/vscode-lean4
