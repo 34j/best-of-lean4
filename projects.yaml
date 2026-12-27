@@ -301,3 +301,7 @@ projects:
     homepage: https://www.nicovideo.jp/tag/Lean
     labels: [ja]
     description: Niconico movies. Entertaining instructions using TTS software have been uploaded.
+  # others
+  - name: Provant
+    github_id: SPLOX-HQ/provant
+    description: Self-hosted AI gateway. A core written in Lean 4 makes the routing and billing decisions, with 145 machine-checked laws.
