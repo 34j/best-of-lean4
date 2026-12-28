@@ -144,6 +144,10 @@ projects:
     github_id: FloatingPragma/observer-patch-holography
     homepage: https://github.com/FloatingPragma/observer-patch-holography/tree/main/Lean
     description: Lean 4 library of Observer Patch Holography, with machine-checked results for an approach to reconstructing physics from observers' records. [Paper](https://philpapers.org/rec/MUEFOC)
+  - name: BioCore
+    category: package
+    github_id: BogdanDidenko/biocore-lean
+    description: Biochemistry on Mathlib. Conservation of elements and charge, direction of reactions, Gibbs energy as a state function, applied to metabolic networks and Rhea reactions.
   # tool
   - name: vscode-lean4
     github_id: leanprover/vscode-lean4
