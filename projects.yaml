@@ -180,6 +180,11 @@ projects:
     category: game
     description: Mainly for Natural Number Game. Be careful not to confuse this with the [Lean 3 version](https://www.ma.imperial.ac.uk/~buzzard/xena/natural_number_game/).
     homepage: https://adam.math.hhu.de/
+  - name: San Leandreas
+    github_id: pragyaangaur/san-leandreas
+    category: game
+    homepage: https://pragyaangaur.dev/san-leandreas/
+    description: Open-world driving and crime game that runs in the browser. The game, the shaders and the compiler from Lean IR to WebAssembly are written in Lean 4.
   # cheatsheet
   - name: (Mathlib4) General Documentation (API Reference)
     category: cheatsheet
