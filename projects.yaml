@@ -144,6 +144,11 @@ projects:
     github_id: FloatingPragma/observer-patch-holography
     homepage: https://github.com/FloatingPragma/observer-patch-holography/tree/main/Lean
     description: Lean 4 library of Observer Patch Holography, with machine-checked results for an approach to reconstructing physics from observers' records. [Paper](https://philpapers.org/rec/MUEFOC)
+  - name: The Möbius Qubit
+    category: package
+    github_id: mobius-twistor/the-mobius-qubit
+    homepage: https://github.com/mobius-twistor/the-mobius-qubit/tree/main/lean
+    description: Lean 4 and Mathlib proofs of elementary mathematical claims (Riemann-sphere qubit geometry, Clifford invariance of Klein's octahedral invariant, magic-state distillation rates) from an independent, speculative framework for twistor-based quantum error correction.
   # tool
   - name: vscode-lean4
     github_id: leanprover/vscode-lean4
