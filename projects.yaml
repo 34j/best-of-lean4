@@ -104,6 +104,10 @@ projects:
   - name: lean-crypto
     category: package
     github_id: joehendrix/lean-crypto
+  - name: shrincs-proofs
+    category: package
+    github_id: bitcoin-2050/shrincs-proofs
+    description: Proofs that a Rust crate accepts a SHRINCS hash-based signature exactly when BIP 363 does.
   - name: CvxLean
     category: package
     github_id: verified-optimization/CvxLean
