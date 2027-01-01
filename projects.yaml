@@ -174,6 +174,10 @@ projects:
     github_id: Archerkattri/mathlas
     pypi_id: mathlas-mcp
     description: MCP server that lets AI agents check proofs with the Lean 4 kernel and search mathlib (via Loogle/LeanSearch).
+  - name: proofgate-lean
+    github_id: alpalbayrak91-boop/proofgate-lean
+    category: tool
+    description: Pre-build static policy gate for Lean 4 files (detects sorry/admit, custom axioms, unsafe attributes, set_option downgrades, and metaprogramming escapes with SARIF 2.1.0 output).
   # game
   - name: Lean Game Server
     github_id: leanprover-community/lean4game
