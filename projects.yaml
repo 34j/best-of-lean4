@@ -144,6 +144,11 @@ projects:
     github_id: FloatingPragma/observer-patch-holography
     homepage: https://github.com/FloatingPragma/observer-patch-holography/tree/main/Lean
     description: Lean 4 library of Observer Patch Holography, with machine-checked results for an approach to reconstructing physics from observers' records. [Paper](https://philpapers.org/rec/MUEFOC)
+  - name: DiscreteWeyl
+    category: package
+    github_id: discrete-conformal/DiscreteWeyl
+    description: 16-module zero-axiom Lean 4 formalization & PyTorch suite for discrete conformal geometry, simplicial gauge loops, and shock-shielded AI dynamics (CC0 1.0).
+
   # tool
   - name: vscode-lean4
     github_id: leanprover/vscode-lean4
